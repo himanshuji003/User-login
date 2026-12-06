@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# User Login | Next.js Authentication Starter
 
-## Getting Started
+An authentication learning project using Next.js App Router, Clerk and a PostgreSQL user schema defined with Prisma.
 
-First, run the development server:
+## Features
+- Clerk provider and sign-in/sign-up route components.
+- Authentication middleware.
+- Prisma user model with unique Clerk ID and email, optional profile fields and timestamps.
+- Reusable shadcn-style UI components.
 
+## Tech stack
+Next.js 16, React 19, TypeScript, Clerk, Prisma 7, PostgreSQL and Tailwind CSS.
+
+## Getting started
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/himanshuji003/User-login.git
+cd User-login
+npm install
 ```
+Configure Clerk publishable and secret keys in your local environment. Configure the PostgreSQL connection according to prisma.config.ts. Review the Prisma client generator configuration before generating the client or applying migrations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Run npm run dev and open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Structure
+- app/(auth): authentication pages
+- app/layout.tsx: Clerk provider
+- middleware.ts: authentication middleware
+- prisma: user schema and migration
+- components/ui: reusable UI components
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Current status
+This is an early-stage authentication starter. The home page is minimal, and end-to-end user synchronization with PostgreSQL has not been verified.
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[Himanshu Kushwaha](https://github.com/himanshuji003)
